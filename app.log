@@ -1,0 +1,94 @@
+мая 12, 2026 8:40:20 PM org.example.Main start
+INFO: Запуск програми
+мая 12, 2026 8:40:21 PM org.example.controller.MainController loadData
+INFO: Дан? завантажено з бази MySQL
+мая 12, 2026 8:40:21 PM org.example.controller.MainController createView
+INFO: ?нтерфейс програми створено
+мая 12, 2026 8:40:22 PM org.example.Main start
+INFO: Головне в?кно програми в?дкрито
+мая 12, 2026 8:40:34 PM org.example.controller.MainController lambda$addSelectionListener$5
+INFO: Обрано заявку ID=1
+мая 12, 2026 8:40:39 PM org.example.controller.MainController updateRequest
+INFO: Оновлено заявку ID=1
+мая 12, 2026 8:40:39 PM org.example.controller.MainController loadData
+INFO: Дан? завантажено з бази MySQL
+мая 12, 2026 8:40:40 PM org.example.controller.MainController lambda$addSelectionListener$5
+INFO: Обрано заявку ID=1
+мая 12, 2026 8:40:45 PM org.example.controller.MainController lambda$addSelectionListener$5
+INFO: Обрано заявку ID=1
+мая 12, 2026 8:40:48 PM org.example.controller.MainController checkRequestsInBackground
+INFO: Користувач запустив фонову перев?рку заявок
+мая 12, 2026 8:40:48 PM org.example.controller.MainController$1 call
+INFO: Початок перев?рки заявок
+мая 12, 2026 8:40:48 PM org.example.controller.MainController$1 call
+INFO: Фонова перев?рка заявок завершена
+мая 12, 2026 8:40:48 PM org.example.controller.MainController lambda$checkRequestsInBackground$6
+INFO: Результат фонової перев?рки передано в TableView
+мая 12, 2026 9:06:47 PM org.example.Main start
+INFO: Запуск програми
+мая 12, 2026 9:06:48 PM org.example.controller.MainController loadData
+INFO: Дан? завантажено з бази MySQL
+мая 12, 2026 9:06:48 PM org.example.controller.MainController createView
+INFO: ?нтерфейс програми створено
+мая 12, 2026 9:06:48 PM org.example.Main start
+INFO: Головне в?кно програми в?дкрито
+мая 12, 2026 9:36:37 PM org.example.Main start
+INFO: Запуск програми
+мая 12, 2026 9:36:38 PM org.example.controller.MainController loadData
+INFO: Дан? завантажено з бази MySQL
+мая 12, 2026 9:36:38 PM org.example.controller.MainController createView
+INFO: ?нтерфейс програми створено
+мая 12, 2026 9:36:39 PM org.example.Main start
+INFO: Головне в?кно програми в?дкрито
+мая 12, 2026 9:36:52 PM org.example.controller.MainController filterExact
+WARNING: Помилка ф?льтрац?ї: Введ?ть значення для пошуку
+мая 12, 2026 9:36:58 PM org.example.controller.MainController filterExact
+INFO: Виконано ф?льтр: topic = ву
+мая 12, 2026 9:37:01 PM org.example.controller.MainController filterExact
+INFO: Виконано ф?льтр: topic = в
+мая 12, 2026 9:37:06 PM org.example.controller.MainController filterExact
+INFO: Виконано ф?льтр: description = в
+мая 12, 2026 9:37:09 PM org.example.controller.MainController loadData
+INFO: Дан? завантажено з бази MySQL
+мая 12, 2026 9:37:09 PM org.example.controller.MainController resetFilter
+INFO: Ф?льтр скинуто
+мая 12, 2026 9:37:17 PM org.example.controller.MainController filterExact
+INFO: Виконано ф?льтр: description = вувуца
+мая 12, 2026 9:37:19 PM org.example.controller.MainController filterExact
+INFO: Виконано ф?льтр: description = вувуц
+мая 12, 2026 9:37:24 PM org.example.controller.MainController filterExact
+WARNING: Помилка ф?льтрац?ї: Введ?ть значення для пошуку
+мая 12, 2026 9:37:28 PM org.example.controller.MainController filterExact
+INFO: Виконано ф?льтр: status = нрва
+мая 12, 2026 9:37:30 PM org.example.controller.MainController filterExact
+INFO: Виконано ф?льтр: status = нова
+мая 12, 2026 9:37:34 PM org.example.controller.MainController loadData
+INFO: Дан? завантажено з бази MySQL
+мая 12, 2026 9:37:34 PM org.example.controller.MainController resetFilter
+INFO: Ф?льтр скинуто
+мая 12, 2026 9:37:46 PM org.example.controller.MainController addRequest
+INFO: Додано нову заявку: 123
+мая 12, 2026 9:37:46 PM org.example.controller.MainController loadData
+INFO: Дан? завантажено з бази MySQL
+мая 12, 2026 9:39:21 PM org.example.controller.MainController checkRequestsInBackground
+INFO: Користувач запустив фонову перев?рку заявок
+мая 12, 2026 9:39:21 PM org.example.controller.MainController$1 call
+INFO: Початок перев?рки заявок
+мая 12, 2026 9:39:22 PM org.example.controller.MainController$1 call
+INFO: Фонова перев?рка заявок завершена
+мая 12, 2026 9:39:22 PM org.example.controller.MainController lambda$checkRequestsInBackground$9
+INFO: Результат фонової перев?рки передано в TableView
+мая 12, 2026 9:40:20 PM org.example.controller.MainController addRequest
+WARNING: Помилка додавання заявки: Опис не може бути порожн?м
+мая 12, 2026 9:42:48 PM org.example.controller.MainController addRequest
+INFO: Додано нову заявку: да
+мая 12, 2026 9:42:48 PM org.example.controller.MainController loadData
+INFO: Дан? завантажено з бази MySQL
+мая 12, 2026 9:42:50 PM org.example.controller.MainController checkRequestsInBackground
+INFO: Користувач запустив фонову перев?рку заявок
+мая 12, 2026 9:42:50 PM org.example.controller.MainController$1 call
+INFO: Початок перев?рки заявок
+мая 12, 2026 9:42:52 PM org.example.controller.MainController$1 call
+INFO: Фонова перев?рка заявок завершена
+мая 12, 2026 9:42:52 PM org.example.controller.MainController lambda$checkRequestsInBackground$9
+INFO: Результат фонової перев?рки передано в TableView
